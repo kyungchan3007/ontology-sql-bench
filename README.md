@@ -4,7 +4,7 @@
 
 **DB 챗봇에게 온톨로지를 주면 정말 더 정확하게 답할까?**
 
-[짝 실험: ontology-coding-bench (연차 코딩)](https://github.com/kyungchan3007/ontology-coding-bench) · [원 영상: 단테 — 온톨로지 실험](https://www.youtube.com/watch?v=bZJa_I8EnUc&feature=youtu.be)
+[짝 실험: ontology-coding-bench (연차 코딩)](https://github.com/kyungchan3007/ontology-coding-bench)
 
 ![Node](https://img.shields.io/badge/node-22.13+-339933?logo=node.js&logoColor=white)
 ![DB](https://img.shields.io/badge/SQLite-hr.db-003B57?logo=sqlite&logoColor=white)
